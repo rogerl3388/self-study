@@ -1,0 +1,1 @@
+This folder holds local files generated while going through the [IBM Data Science Professional Certificate on Coursera](https://www.coursera.org/professional-certificates/ibm-data-science)
